@@ -99,6 +99,11 @@ public final class ArrayQueue {
         }
     }
 
+    // test only: a new DefaultLocale lint issue
+    public String describe() {
+        return String.format("front %d rear %d", front, rear);
+    }
+
     // empty the queue
     public void emptyQueue() {
         front = 0;
